@@ -1,1 +1,6 @@
-
+title: Nensija_Title
+logo: /assets/img/logo.png
+description: Nensija_Description
+show_downloads: true
+google_analytics:
+theme: jekyll-theme-minimal
